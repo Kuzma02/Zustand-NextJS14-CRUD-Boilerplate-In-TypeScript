@@ -1,6 +1,8 @@
+# NextJS14 and Zustand CRUD App Boilerplate
+
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](sponsor.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
 
-# NextJS14 and Zustand CRUD App Boilerplate
+[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/d74f2866-fbfb-4ac3-ab8e-f58961a245fe" />](https://www.kuzmanovicaleksandar.com/en)
 
 ![crud zustand](https://github.com/Kuzma02/Zustand-NextJS14-CRUD-Boilerplate-In-JS/assets/138793624/2e048766-0d3f-41e1-93be-13cd8716a135)
 
